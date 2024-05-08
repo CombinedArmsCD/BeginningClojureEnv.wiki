@@ -1,5 +1,9 @@
 # Different distros
 
+You will need the file `clojure.aliases.sh` located at the link below;
+
+[Link to clojure-aliases.sh](https://github.com/CombinedArmsCD/BeginningClojureEnv/blob/main/src/linux-bash-aliases/clojure-aliases.sh)
+
 ## Debian
 
 Setting up Bash quick commands
@@ -19,3 +23,5 @@ unset i
 
 
 ## CentOS / Oracle Linux
+
+There is no requirement to include in the `~/.bashrc` file (though you could do this to be certain it will work)
